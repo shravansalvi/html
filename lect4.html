@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>HTML Lecture 4 - Forms</title>
+</head>
+<body>
+  <nav>
+    <div style="text-align:center; margin-bottom: 20px;"></div>
+    <a href="index.html">Home</a>
+    <a href="lect1.html">Lecture 1</a>
+    <a href="lect2.html">Lecture 2</a>
+    <a href="lect3.html">Lecture 3</a>
+    <a href="lect5.html">Lecture 5</a>
+  </nav>
+  <h1>Registration Form Example</h1>
+  <form action="/submit" method="get">
+    <label for="name">Name:</label>
+    <input id="name" name="username" type="text" required><br>
+    
+    <label for="age">Age:</label>
+    <input id="age" name="userage" type="number"><br>
+    
+    <label for="password">Password:</label>
+    <input id="password" name="userpass" type="password"><br>
+    
+    <label>Gender:</label>
+    <input type="radio" id="male" name="gender" value="male"><label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="female"><label for="female">Female</label><br>
+    
+    <label for="bio">Bio:</label>
+    <textarea id="bio" name="userbio"></textarea><br>
+    
+    <label for="subjects">Favourite Subject:</label>
+    <select id="subjects" name="subject">
+      <option value="html">HTML</option>
+      <option value="css">CSS</option>
+      <option value="js">JavaScript</option>
+    </select><br>
+    
+    <button type="submit">Submit</button>
+  </form>
+
+</body>
+</html>
